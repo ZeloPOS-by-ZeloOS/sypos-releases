@@ -15,9 +15,9 @@
     "win-x64": {
       "artifact": {
         "type": "nsis",
-        "url": "https://github.com/SyPOS-by-Sourcepeak/sypos-releases/releases/download/sypos-stable-v2.0.1-build-192/ZeloPOS-Setup-2.0.1.exe",
-        "size": 122291321,
-        "sha256": "71749c9f646944c83cff867eb00c8f42ad56beb4a55c9062bf9163f0e4b491d1"
+        "url": "https://github.com/SyPOS-by-Sourcepeak/sypos-releases/releases/download/sypos-stable-v2.0.1-build-193/ZeloPOS-Setup-2.0.1.exe",
+        "size": 122499772,
+        "sha256": "ffbf1e7ac862619949d8fc23a4547002fcfd0e5fecce3674f1ea06143372cdeb"
       }
     }
   }
